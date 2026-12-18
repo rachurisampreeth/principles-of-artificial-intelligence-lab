@@ -27,9 +27,7 @@ An AI project follows a systematic workflow that involves identifying a problem,
 10. Feedback and Improvement
 
 ## Workflow Diagram
-
-![AI Project Workflow](ai-project-workflow.png)
-
+![AI Project Workflow](ai-project-workflow.drawio.png)
 ## Result
 
 Successfully designed and constructed a general AI project workflow using draw.io, illustrating the major stages of AI model development and deployment.
