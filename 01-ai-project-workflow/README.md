@@ -26,6 +26,9 @@ An AI project follows a systematic workflow that involves identifying a problem,
 9. Deployment
 10. Feedback and Improvement
 
+## Workflow Diagram
+
+![AI Project Workflow](ai-project-workflow.png)
 
 ## Result
 
